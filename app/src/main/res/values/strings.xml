@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Monochrome</string>
+    <string name="accessibility_service_label">Monochrome Swipe Down</string>
+    <string name="accessibility_service_description">Opens notifications when swiping down on the home screen. Reads zero screen content and runs zero background tasks.</string>
+
+    <string name="action_hide_from_library">Hide from App Library</string>
+    <string name="action_pin_to_home">Pin to Home</string>
+    <string name="action_remove_from_home">Remove from Home</string>
+    <string name="action_pin_to_dock">Pin to Dock</string>
+    <string name="action_remove_from_dock">Remove from Dock</string>
+    <string name="action_app_info">App Info</string>
+    <string name="action_uninstall">Uninstall</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_unhide">Unhide</string>
+    <string name="action_close">Close</string>
+    <string name="action_done">Done</string>
+    <string name="action_enable">Enable</string>
+    <string name="action_later">Later</string>
+
+    <string name="settings_title">Monochrome</string>
+    <string name="settings_hidden_apps">Hidden Apps</string>
+    <string name="settings_grid_columns">Grid Columns</string>
+    <string name="settings_at_a_glance">At a Glance</string>
+    <string name="settings_home_labels">Home Labels</string>
+    <string name="settings_library_labels">App Library Labels</string>
+    <string name="settings_swipe_down">Swipe Down Shade</string>
+    <string name="settings_default_launcher">Default Home App</string>
+    <string name="settings_restart_launcher">Restart Launcher</string>
+
+    <string name="hidden_apps_title">Hidden Apps</string>
+    <string name="hidden_apps_empty">No hidden apps</string>
+    <string name="hidden_apps_hint">Long-press any app in the library to hide it.</string>
+
+    <string name="accessibility_prompt_title">Enable Swipe Down Shade</string>
+    <string name="accessibility_prompt_body">Turn on "Monochrome Swipe Down" in Accessibility so swiping down anywhere on the home screen opens notifications (swipe down again for quick settings).</string>
+
+    <string name="status_on">On</string>
+    <string name="status_off">Off</string>
+    <string name="status_enabled">Enabled</string>
+    <string name="status_setup">Set up</string>
+    <string name="status_cols_4">4</string>
+    <string name="status_cols_5">5</string>
+    <plurals name="hidden_count">
+        <item quantity="one">%1$d hidden</item>
+        <item quantity="other">%1$d hidden</item>
+    </plurals>
+    <string name="toast_hidden_format">%1$s hidden</string>
+    <string name="toast_restored_format">%1$s restored</string>
+    <string name="toast_home_full">Home screen is full</string>
+    <string name="toast_dock_full">Dock is full</string>
+    <string name="toast_launch_failed">Unable to open app</string>
+    <string name="alarm_format">Alarm %1$s</string>
+</resources>
